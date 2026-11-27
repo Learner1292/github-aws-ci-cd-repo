@@ -1,0 +1,14 @@
+version: 0.2
+
+phases:
+  build:
+    commands:
+      - echo "Building application"
+      - echo "Preparing Deployment package"
+
+
+artifacts:
+  files:
+    - appspec.yml
+    - index.html
+    - scripts/**/*
